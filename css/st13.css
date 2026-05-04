@@ -1,0 +1,14 @@
+ img{
+    height: 50px;
+    width: 50px;
+}
+.navbar-brand{
+    display:flex;
+    align-items: center;}
+ .navbar{
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+#nav{
+    background-color: rgb(188, 219, 230)!important;
+    }
